@@ -14,5 +14,13 @@ const products = [
   { name: "Mouse", price: 5 },
   { name: "Monitor", price: 60 },
 ];
+//result of Join is a string
 
-// your code
+const names = products.map((p)=> p.name);
+
+const prices = products.map((p)=> p.price);
+
+console.log(names.join(' , '))
+console.log(prices.join(' + '))
+
+

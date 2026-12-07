@@ -16,3 +16,17 @@ const users = [
 ];
 
 // your code
+
+const countByCity = users.reduce( (counts, user) => {
+  const city = user.city;
+
+  if (!counts[city]) {
+    counts[city] = 1;
+  } else {
+    counts[city]++;
+  }
+
+  return counts;
+}, {});
+
+console.log(countByCity);

@@ -15,4 +15,7 @@ const products = [
   { name: "Monitor", price: 60 },
 ];
 
-// your code
+const dPrice = products.map((p)=> p.price + 2)
+
+console.log(dPrice);
+console.log(products)

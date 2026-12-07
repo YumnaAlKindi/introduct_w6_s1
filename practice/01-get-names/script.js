@@ -13,4 +13,6 @@ const products = [
   { name: "Monitor", price: 60 },
 ];
 
-// your code
+const name = products.map((p) => p.name);
+
+console.log(name)

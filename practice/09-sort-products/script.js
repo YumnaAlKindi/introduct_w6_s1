@@ -18,3 +18,7 @@ const products = [
 ];
 
 // your code
+
+const descPrice = products.slice().sort((a,b) => a.price - b.price);
+console.log(descPrice);
+console.log(descPrice.map((product) => product.name));

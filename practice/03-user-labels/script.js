@@ -14,4 +14,12 @@ const users = [
   { name: "Ali", age: 27, city: "Salalah" },
 ];
 
-// your code
+const text = users.map((t) => 
+  `${t.name} (${t.age})`
+);
+
+const text2 = users.map(({name, age})=> `${name} (${age})`);
+
+
+console.log(text);
+console.log(text2);

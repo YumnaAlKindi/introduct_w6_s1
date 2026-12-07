@@ -16,3 +16,9 @@ const users = [
 ];
 
 // your code
+
+const under18 = users.some((t)=> t.age < 18);
+console.log("under 18", under18);
+
+const allInMuscat = users.every((t)=> t.city === "Muscat");
+console.log("All live in Muscat", allInMuscat)

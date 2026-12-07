@@ -17,3 +17,17 @@ const products = [
 ];
 
 // your code
+
+const copyProducts = [...products];
+
+copyProducts.sort( (a, b) =>
+  b.price - a.price
+);
+
+const firstThree = copyProducts.slice(0, 3);
+
+const topThree = firstThree.map( (product) =>
+  product.name
+);
+
+console.log(topThree);
